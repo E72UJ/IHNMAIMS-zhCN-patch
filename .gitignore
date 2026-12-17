@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+build/
+dist/
+*.tmp
+*.log
+backup/
+_ihnm_zh_patch_backup/
+.DS_Store

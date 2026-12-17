@@ -1,0 +1,124 @@
+{
+ "files": [
+  {
+   "path": "GameAssembly.dll",
+   "original_size": 27507200,
+   "original_sha256": "91d54e90ce76926fe71bdd1dab5cbd836e702fc5e83118e2400f393ae7901b4a",
+   "localized_size": 27507200,
+   "localized_sha256": "b76484c7dd196d3e9f15a07997b9695b901f24f463dfdf22b4b200d4b788ff7b",
+   "patch": "patches/GameAssembly.dll.bsdiff",
+   "patch_size": 221,
+   "patch_sha256": "f6136dcee80d1440713f4fa385cc0eadadd26aa8be43ca961d9ec4eb67d8dbe5"
+  },
+  {
+   "path": "IHNMAIMS_Data/level0",
+   "original_size": 11836,
+   "original_sha256": "98962dcfbae34e3b93454f0b350e7dd7b82e12d7b085db31d9da52917f430072",
+   "localized_size": 11848,
+   "localized_sha256": "d33d6968724589617cd356553e48ba0659cd65c7c1959a1cd9837a7b180f9d33",
+   "patch": "patches/IHNMAIMS_Data/level0.bsdiff",
+   "patch_size": 243,
+   "patch_sha256": "4eef71ac0adde5e1fa675480fa146d084afe4c604006d01f40abc8b396b99ff6"
+  },
+  {
+   "path": "IHNMAIMS_Data/level2",
+   "original_size": 145056,
+   "original_sha256": "1215c2d09ae2d2524bf8b6e60a676988840f50f856a06b0651ebb9830e98da8c",
+   "localized_size": 145048,
+   "localized_sha256": "0ead3ef1479756aeee2afcb17c732bff86386de99a02d997a0d9783b95953a3d",
+   "patch": "patches/IHNMAIMS_Data/level2.bsdiff",
+   "patch_size": 511,
+   "patch_sha256": "d41a5e90bea0e91a20774c1cc41314fbe56d1c89f984ab9516647adaaf6a9462"
+  },
+  {
+   "path": "IHNMAIMS_Data/level3",
+   "original_size": 558188,
+   "original_sha256": "6fbfe516048f418515fd101be7e12bb7edc7aa44d126001b5cd4866061d5d557",
+   "localized_size": 555928,
+   "localized_sha256": "83c88175fc4e9aeb13e7f11cf12294762c318f01ccd2166e956ae6eef0c5883b",
+   "patch": "patches/IHNMAIMS_Data/level3.bsdiff",
+   "patch_size": 10735,
+   "patch_sha256": "801847b778e1c0ef30126c0a79679b81a767988371b64f5fc3819d2b5ac3eca8"
+  },
+  {
+   "path": "IHNMAIMS_Data/level5",
+   "original_size": 660396,
+   "original_sha256": "5c2342a4b3c493d703ed0f636ca1655b245e82362f76125d440981452f439602",
+   "localized_size": 658136,
+   "localized_sha256": "8fb801037f4086adee0581fb0f3fc26ee777aaa2c1f98653027a6b73aa381872",
+   "patch": "patches/IHNMAIMS_Data/level5.bsdiff",
+   "patch_size": 10287,
+   "patch_sha256": "633bcb122c0793e05cea0092ee31fa2be99ef7e7aa0158e98462c227d94679d7"
+  },
+  {
+   "path": "IHNMAIMS_Data/resources.assets",
+   "original_size": 2095400,
+   "original_sha256": "955d57a8192037ad75e14523d03941c58140718fb1973db9335fbd7395ba37b6",
+   "localized_size": 18949720,
+   "localized_sha256": "bdf2eca9a375c7da803ec1988353b95c8cfffaeda07d5148a436757889f94fa1",
+   "patch": "patches/IHNMAIMS_Data/resources.assets.bsdiff",
+   "patch_size": 1776505,
+   "patch_sha256": "5a13c7d4d6e6f6dce2478193264937e357f2c76444a1e5cef19c916cd03cacdb"
+  },
+  {
+   "path": "IHNMAIMS_Data/sharedassets0.assets",
+   "original_size": 305300,
+   "original_sha256": "6ecdc2d18bc983535dbe58affe9dfbc3b69725b2d0efa3062cea335b9d964418",
+   "localized_size": 4575696,
+   "localized_sha256": "f84fea453d9033ccf34dcabc51aa65f747038274fa7f5c090d09f265238c6cad",
+   "patch": "patches/IHNMAIMS_Data/sharedassets0.assets.bsdiff",
+   "patch_size": 839771,
+   "patch_sha256": "f32714da37b215a6212f1c7fa4d5bf2b8f607dd2a5baedfaf0612b42d347c69a"
+  },
+  {
+   "path": "IHNMAIMS_Data/sharedassets2.assets",
+   "original_size": 355780,
+   "original_sha256": "2de1a09a9c41cf3828d2fe2a3788e904ba83eff1fb3bc09bcb3fe2c99d793709",
+   "localized_size": 4626168,
+   "localized_sha256": "7363df5561621e7c9395e6fd59b20d062d0518e5474dcc4a55cefc1e32dc36c0",
+   "patch": "patches/IHNMAIMS_Data/sharedassets2.assets.bsdiff",
+   "patch_size": 828214,
+   "patch_sha256": "65a1407d2358874f0e1d4c4ee740a366e60392440b1cd18906709b42bcd3d03b"
+  },
+  {
+   "path": "IHNMAIMS_Data/Plugins/x86_64/DosEmu.dll",
+   "original_size": 757248,
+   "original_sha256": "07851241ea338bde6e66032e049adb98cb583b2a1a717b450561d74f6b1318f9",
+   "localized_size": 757760,
+   "localized_sha256": "743c9c52982c405fc0762bcf45c700e9edfbea73ebbc5df995e9444455b0aec0",
+   "patch": "patches/IHNMAIMS_Data/Plugins/x86_64/DosEmu.dll.bsdiff",
+   "patch_size": 405,
+   "patch_sha256": "a56db754c6d9e461db379be6fc918e83f4e69b17abcbebca8a79c4d0e4c4426c"
+  },
+  {
+   "path": "IHNMAIMS_Data/StreamingAssets/disk_EN/scream/S.prg",
+   "original_size": 542311,
+   "original_sha256": "49786175c0837cb58c8553c27fd1a277220ff7c25ee9d4bb779981f80f7255f5",
+   "localized_size": 559407,
+   "localized_sha256": "22f5f0ab1d5bb1b17d3f03e061340218408f9ba74c258163702c2424f1ba2968",
+   "patch": "patches/IHNMAIMS_Data/StreamingAssets/disk_EN/scream/S.prg.bsdiff",
+   "patch_size": 92196,
+   "patch_sha256": "067ffe4785ae10b044cfdd4e051825a2ddf0644290b6bb0d30f725cd8482d6bb"
+  },
+  {
+   "path": "IHNMAIMS_Data/StreamingAssets/disk_EN/scream/SCREAM.RES",
+   "original_size": 79211140,
+   "original_sha256": "0a2f59a8fdea8c9685cb5a3665dd9b5754dd8a1020c4de8ac2747caad43bf276",
+   "localized_size": 78792130,
+   "localized_sha256": "27c26eeab7f89af0614b91a89fa3ccde64ee78cafb1e502abaf25d0e2ea4909a",
+   "patch": "patches/IHNMAIMS_Data/StreamingAssets/disk_EN/scream/SCREAM.RES.bsdiff",
+   "patch_size": 201555,
+   "patch_sha256": "31ca17ecd5c3b5e9638840dfe6bdeeecbe11bf340c82a1cb174626edd39df08b"
+  },
+  {
+   "path": "IHNMAIMS_Data/StreamingAssets/disk_EN/scream/SCRIPTS.RES",
+   "original_size": 493597,
+   "original_sha256": "a4a1f9812025c56a73402213ca0c01a21d67c3875beaa8a1211b537dd6cf985b",
+   "localized_size": 428840,
+   "localized_sha256": "03137fc6f2eba735a2ee1d3ff12a6bc17b814f8631932b04f61463550e10623a",
+   "patch": "patches/IHNMAIMS_Data/StreamingAssets/disk_EN/scream/SCRIPTS.RES.bsdiff",
+   "patch_size": 75719,
+   "patch_sha256": "2658aceaa2e4c55f50bbc418cd8f713fb3a41ffa66aa9227503e01a6fcc75b0d"
+  }
+ ]
+}

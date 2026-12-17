@@ -1,0 +1,1437 @@
+[
+ {
+  "language_block": "ENGLISH",
+  "offset": 16900824,
+  "byte_length": 2452,
+  "entries": [
+   {
+    "key": "UI_MAINMENU_CONTINUEGAME",
+    "text": "继续游戏",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_STARTGAME",
+    "text": "开始新游戏",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_OPTIONS",
+    "text": "设置",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_EXTRAS",
+    "text": "额外内容",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_CREDITS",
+    "text": "制作人员",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_EXIT",
+    "text": "退出游戏",
+    "flag": "1"
+   },
+   {
+    "key": "UI_POPUP_EXIT_GAME",
+    "text": "确定要退出游戏吗？",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_PRESS_ANY",
+    "text": "按任意键开始",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SUBTITLE_NAVIGATE",
+    "text": "选择",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SUBTITLE_CONFIRM",
+    "text": "确认",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SUBTITLE_CANCEL",
+    "text": "取消",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SUBTITLE_BACK",
+    "text": "返回",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SUBTITLE_SPEEDUP",
+    "text": "加速",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SUBTITLE_PLAY",
+    "text": "播放",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SUBTITLE_STOP",
+    "text": "停止",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SUBTITLE_FULLCREEN",
+    "text": "全屏幕",
+    "flag": "1"
+   },
+   {
+    "key": "UI_EXTRAS_TITLE",
+    "text": "额外内容",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_TITLE",
+    "text": "设置",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_FILTER",
+    "text": "画面滤镜",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_SCREENMODE",
+    "text": "显示模式",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_BG",
+    "text": "背景",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_LANGUAGE",
+    "text": "语言",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_UI_VOLUME",
+    "text": "界面音量",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_CURSOR_SENS",
+    "text": "光标灵敏度",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_PRECISION_CURSOR_SENS",
+    "text": "精细移动灵敏度",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_SELECTED_LANGUAGE",
+    "text": "简体中文",
+    "flag": "1"
+   },
+   {
+    "key": "UI_LANGUAGE_WARNING",
+    "text": "<u><b>注意</b></u>：切换语言会改用该语言的独立存档。",
+    "flag": "1"
+   },
+   {
+    "key": "UI_FILTER_ORIGINAL",
+    "text": "原始像素",
+    "flag": "1"
+   },
+   {
+    "key": "UI_FILTER_SMOOTH",
+    "text": "平滑",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SCREENMODE_NORMAL",
+    "text": "原始比例",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SCREENMODE_FIT",
+    "text": "适应画面",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SCREENMODE_FULSCREEN",
+    "text": "全屏幕",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_00",
+    "text": "无",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_01",
+    "text": "背景 01",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_02",
+    "text": "背景 02",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_03",
+    "text": "背景 03",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_04",
+    "text": "背景 04",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_05",
+    "text": "背景 05",
+    "flag": "1"
+   },
+   {
+    "key": "UI_LOADING",
+    "text": "加载中……",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER_TITLE",
+    "text": "控制器已中断连接",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER",
+    "text": "请重新连接控制器，或按下另一个控制器的任意键以继续。",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER_PC",
+    "text": "请重新连接控制器，或按下键盘或另一个控制器的任意键以继续。",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER_PS4",
+    "text": "请重新连接 DUALSHOCK*4 无线控制器，或按下另一个控制器的任意键以继续。",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER_PS5",
+    "text": "请重新连接 DualSense* 无线控制器，或按下另一个控制器的任意键以继续。",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_CHIEF_EXECUTIVE_OFFICER",
+    "text": "执行官",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_CHIEF_OPERATING_OFFICER",
+    "text": "运营官",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_DIRECTOR_BUSINESS",
+    "text": "业务拓展总监",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_PROJECT_MANAGER",
+    "text": "项目经理",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_PROJECT_COORDINATOR",
+    "text": "项目协调",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_COMMUNITY_MANAGER",
+    "text": "社区经理",
+    "flag": "1"
+   },
+   {
+    "key": "UI_PAUSE_RESUME",
+    "text": "继续游戏",
+    "flag": "1"
+   },
+   {
+    "key": "UI_PAUSE_MANUAL",
+    "text": "游戏说明",
+    "flag": "1"
+   },
+   {
+    "key": "UI_PAUSE_BACK_MENU",
+    "text": "返回主菜单",
+    "flag": "1"
+   },
+   {
+    "key": "UI_POPUP_WARNING_SAVE",
+    "text": "本游戏不会自动存档。确定要返回主菜单吗？",
+    "flag": "1"
+   },
+   {
+    "key": "UI_EXTRAS_ORIGINAL_SOUNDTRACKS",
+    "text": "原声音乐",
+    "flag": "1"
+   },
+   {
+    "key": "UI_WELCOME_GAMERTAG",
+    "text": "欢迎，",
+    "flag": "1"
+   }
+  ]
+ },
+ {
+  "language_block": "FRENCH",
+  "offset": 16903296,
+  "byte_length": 2819,
+  "entries": [
+   {
+    "key": "UI_MAINMENU_CONTINUEGAME",
+    "text": "Continuer",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_STARTGAME",
+    "text": "Nouveau jeu",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_OPTIONS",
+    "text": "Paramètres",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_EXTRAS",
+    "text": "Suppléments",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_CREDITS",
+    "text": "Crédits",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_EXIT",
+    "text": "Sortie",
+    "flag": "1"
+   },
+   {
+    "key": "UI_POPUP_EXIT_GAME",
+    "text": "Êtes-vous sûr de vouloir quitter le jeu ?",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_PRESS_ANY",
+    "text": "Appuyer sur n'importe quelle touche",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SUBTITLE_NAVIGATE",
+    "text": "Naviguer",
+    "flag": "0.97"
+   },
+   {
+    "key": "UI_SUBTITLE_CONFIRM",
+    "text": "Confirmer",
+    "flag": "0.97"
+   },
+   {
+    "key": "UI_SUBTITLE_CANCEL",
+    "text": "Annuler",
+    "flag": "0.97"
+   },
+   {
+    "key": "UI_SUBTITLE_BACK",
+    "text": "Dos",
+    "flag": "0.97"
+   },
+   {
+    "key": "UI_SUBTITLE_SPEEDUP",
+    "text": "Accélérer",
+    "flag": "0.97"
+   },
+   {
+    "key": "UI_SUBTITLE_PLAY",
+    "text": "Jouer",
+    "flag": "0.97"
+   },
+   {
+    "key": "UI_SUBTITLE_STOP",
+    "text": "Arrêter",
+    "flag": "0.97"
+   },
+   {
+    "key": "UI_SUBTITLE_FULLCREEN",
+    "text": "Plein écran",
+    "flag": "1"
+   },
+   {
+    "key": "UI_EXTRAS_TITLE",
+    "text": "SUPPLÉMENTAIRES",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_TITLE",
+    "text": "PARAMÈTRES",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_FILTER",
+    "text": "Filtre",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_SCREENMODE",
+    "text": "Mode écran",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_BG",
+    "text": "Arrière-plan",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_LANGUAGE",
+    "text": "Langue",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_UI_VOLUME",
+    "text": "Volume de UI",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_CURSOR_SENS",
+    "text": "Sensibilité",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_PRECISION_CURSOR_SENS",
+    "text": "Sensibilité",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_SELECTED_LANGUAGE",
+    "text": "Français",
+    "flag": "1"
+   },
+   {
+    "key": "UI_LANGUAGE_WARNING",
+    "text": "<u><b>Attention</b></u> : changer la langue entraînera le passage à un autre fichier de sauvegarde du jeu.",
+    "flag": "1"
+   },
+   {
+    "key": "UI_FILTER_ORIGINAL",
+    "text": "Pixel parfait",
+    "flag": "1"
+   },
+   {
+    "key": "UI_FILTER_SMOOTH",
+    "text": "Lisse",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SCREENMODE_NORMAL",
+    "text": "Normale",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SCREENMODE_FIT",
+    "text": "Ajuster",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SCREENMODE_FULSCREEN",
+    "text": "Plein écran",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_00",
+    "text": "Aucun",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_01",
+    "text": "BG 01",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_02",
+    "text": "BG 02",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_03",
+    "text": "BG 03",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_04",
+    "text": "BG 04",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_05",
+    "text": "BG 05",
+    "flag": "1"
+   },
+   {
+    "key": "UI_LOADING",
+    "text": "Chargement...",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER_TITLE",
+    "text": "MANETTE DU JOUEUR",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER",
+    "text": "Reconnectez la manette du lecteur ou appuyez sur n'importe quel bouton d'une nouvelle manette pour l'attribuer au lecteur.",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER_PC",
+    "text": "Reconnectez le contrôleur du lecteur ou appuyez sur n'importe quel bouton d'un nouveau contrôleur ou clavier pour l'assigner au lecteur.",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER_PS4",
+    "text": "Reconnectez la manette sans fil DUALSHOCK*4 ou appuyez sur n'importe quel bouton d'une nouvelle manette sans fil DUALSHOCK*4 pour l'attribuer au lecteur.",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER_PS5",
+    "text": "Reconnectez la manette sans fil DualSense* ou appuyez sur n'importe quel bouton d'une nouvelle manette sans fil DualSense* pour l'attribuer au lecteur.",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_CHIEF_EXECUTIVE_OFFICER",
+    "text": "Chef de la direction",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_CHIEF_OPERATING_OFFICER",
+    "text": "Chef de l'exploitation",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_DIRECTOR_BUSINESS",
+    "text": "Directeur du développement commercial",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_PROJECT_MANAGER",
+    "text": "Chef de projet",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_PROJECT_COORDINATOR",
+    "text": "Coordinateur de projet",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_COMMUNITY_MANAGER",
+    "text": "Gestionnaire de communauté",
+    "flag": "1"
+   },
+   {
+    "key": "UI_PAUSE_RESUME",
+    "text": "Résumer",
+    "flag": "1"
+   },
+   {
+    "key": "UI_PAUSE_MANUAL",
+    "text": "Manuel",
+    "flag": "1"
+   },
+   {
+    "key": "UI_PAUSE_BACK_MENU",
+    "text": "Retour au menu principal",
+    "flag": "1"
+   },
+   {
+    "key": "UI_POPUP_WARNING_SAVE",
+    "text": "Le jeu ne se sauvegarde pas automatiquement. Êtes-vous sûr de vouloir retourner au menu principal ?",
+    "flag": "1"
+   },
+   {
+    "key": "UI_EXTRAS_ORIGINAL_SOUNDTRACKS",
+    "text": "Bande son",
+    "flag": "1"
+   },
+   {
+    "key": "UI_WELCOME_GAMERTAG",
+    "text": "Bienvenue, ",
+    "flag": "1"
+   }
+  ]
+ },
+ {
+  "language_block": "GERMAN",
+  "offset": 16906136,
+  "byte_length": 2940,
+  "entries": [
+   {
+    "key": "UI_MAINMENU_CONTINUEGAME",
+    "text": "Weitermachen",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_STARTGAME",
+    "text": "Neues Spiel",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_OPTIONS",
+    "text": "Einstellungen",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_EXTRAS",
+    "text": "Extras",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_CREDITS",
+    "text": "Credits",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_EXIT",
+    "text": "Ausfahrt",
+    "flag": "1"
+   },
+   {
+    "key": "UI_POPUP_EXIT_GAME",
+    "text": "Sind Sie sicher, dass Sie das Spiel verlassen wollen?",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_PRESS_ANY",
+    "text": "Drücken Sie eine beliebige Taste",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SUBTITLE_NAVIGATE",
+    "text": "Navigieren",
+    "flag": "0.85"
+   },
+   {
+    "key": "UI_SUBTITLE_CONFIRM",
+    "text": "Bestätigen",
+    "flag": "0.85"
+   },
+   {
+    "key": "UI_SUBTITLE_CANCEL",
+    "text": "Stornieren",
+    "flag": "0.85"
+   },
+   {
+    "key": "UI_SUBTITLE_BACK",
+    "text": "Zurück",
+    "flag": "0.85"
+   },
+   {
+    "key": "UI_SUBTITLE_SPEEDUP",
+    "text": "Beschleunigen",
+    "flag": "0.85"
+   },
+   {
+    "key": "UI_SUBTITLE_PLAY",
+    "text": "Spielen",
+    "flag": "0.85"
+   },
+   {
+    "key": "UI_SUBTITLE_STOP",
+    "text": "Anhalten",
+    "flag": "0.85"
+   },
+   {
+    "key": "UI_SUBTITLE_FULLCREEN",
+    "text": "Vollbild",
+    "flag": "1"
+   },
+   {
+    "key": "UI_EXTRAS_TITLE",
+    "text": "EXTRAS",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_TITLE",
+    "text": "EINSTELLUNGEN",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_FILTER",
+    "text": "Filter",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_SCREENMODE",
+    "text": "Bildschirmmodus",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_BG",
+    "text": "Hintergrund",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_LANGUAGE",
+    "text": "Sprache",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_UI_VOLUME",
+    "text": "UI-Lautstärke",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_CURSOR_SENS",
+    "text": "Empfindlichkeit",
+    "flag": "0.78"
+   },
+   {
+    "key": "UI_OPTIONS_PRECISION_CURSOR_SENS",
+    "text": "Empfindlichkeit",
+    "flag": "0.78"
+   },
+   {
+    "key": "UI_OPTIONS_SELECTED_LANGUAGE",
+    "text": "Deutsch",
+    "flag": "1"
+   },
+   {
+    "key": "UI_LANGUAGE_WARNING",
+    "text": "<u><b>Warnung</b></u>: Wenn Sie die Sprache ändern, wird auf eine andere Spielspeicherdatei umgeschaltet",
+    "flag": "1"
+   },
+   {
+    "key": "UI_FILTER_ORIGINAL",
+    "text": "Pixel perfekt",
+    "flag": "1"
+   },
+   {
+    "key": "UI_FILTER_SMOOTH",
+    "text": "Glatt",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SCREENMODE_NORMAL",
+    "text": "Normal",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SCREENMODE_FIT",
+    "text": "Fit",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SCREENMODE_FULSCREEN",
+    "text": "Vollbild",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_00",
+    "text": "Keiner",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_01",
+    "text": "BG 01",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_02",
+    "text": "BG 02",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_03",
+    "text": "BG 03",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_04",
+    "text": "BG 04",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_05",
+    "text": "BG 05",
+    "flag": "1"
+   },
+   {
+    "key": "UI_LOADING",
+    "text": "Laden...",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER_TITLE",
+    "text": "SPIELER-CONTROLLER",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER",
+    "text": "Schließen Sie den Spieler-Controller erneut an oder drücken Sie eine beliebige Taste auf einem neuen Controller, um ihn dem Spieler zuzuweisen.",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER_PC",
+    "text": "Schließen Sie den Player-Controller erneut an oder drücken Sie eine beliebige Taste auf einem neuen Controller oder einer neuen Tastatur, um sie dem Player zuzuweisen.",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER_PS4",
+    "text": "Schließen Sie den DUALSHOCK*4 Wireless-Controller erneut an oder drücken Sie eine beliebige Taste auf einem neuen DUALSHOCK*4 Wireless-Controller, um ihn dem Spieler zuzuweisen.",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER_PS5",
+    "text": "Schließen Sie den DualSense* Wireless-Controller erneut an oder drücken Sie eine beliebige Taste auf einem neuen DualSense* Wireless-Controller, um ihn dem Spieler zuzuweisen.",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_CHIEF_EXECUTIVE_OFFICER",
+    "text": "Geschäftsführender Beamter",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_CHIEF_OPERATING_OFFICER",
+    "text": "Betriebsleiter",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_DIRECTOR_BUSINESS",
+    "text": "Direktor für Geschäftsentwicklung",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_PROJECT_MANAGER",
+    "text": "Projektleiter",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_PROJECT_COORDINATOR",
+    "text": "Projekt-Koordinator",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_COMMUNITY_MANAGER",
+    "text": "Community-Manager",
+    "flag": "1"
+   },
+   {
+    "key": "UI_PAUSE_RESUME",
+    "text": "Zusammenfassen",
+    "flag": "1"
+   },
+   {
+    "key": "UI_PAUSE_MANUAL",
+    "text": "Handbuch",
+    "flag": "1"
+   },
+   {
+    "key": "UI_PAUSE_BACK_MENU",
+    "text": "Zurück zum Hauptmenü",
+    "flag": "1"
+   },
+   {
+    "key": "UI_POPUP_WARNING_SAVE",
+    "text": "Das Spiel speichert nicht automatisch. Sind Sie sicher, dass Sie zum Hauptmenü zurückkehren möchten?",
+    "flag": "1"
+   },
+   {
+    "key": "UI_EXTRAS_ORIGINAL_SOUNDTRACKS",
+    "text": "Tonspur",
+    "flag": "1"
+   },
+   {
+    "key": "UI_WELCOME_GAMERTAG",
+    "text": "Willkommen, ",
+    "flag": "1"
+   }
+  ]
+ },
+ {
+  "language_block": "SPANISH",
+  "offset": 16909096,
+  "byte_length": 2737,
+  "entries": [
+   {
+    "key": "UI_MAINMENU_CONTINUEGAME",
+    "text": "Continuar",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_STARTGAME",
+    "text": "Nuevo juego",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_OPTIONS",
+    "text": "Ajustes",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_EXTRAS",
+    "text": "Extras",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_CREDITS",
+    "text": "Créditos",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_EXIT",
+    "text": "Salir",
+    "flag": "1"
+   },
+   {
+    "key": "UI_POPUP_EXIT_GAME",
+    "text": "¿Estás seguro de que quieres dejar el juego?",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_PRESS_ANY",
+    "text": "Pulse cualquier botón",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SUBTITLE_NAVIGATE",
+    "text": "Navegar",
+    "flag": "0.87"
+   },
+   {
+    "key": "UI_SUBTITLE_CONFIRM",
+    "text": "Confirmar",
+    "flag": "0.87"
+   },
+   {
+    "key": "UI_SUBTITLE_CANCEL",
+    "text": "Cancelar",
+    "flag": "0.87"
+   },
+   {
+    "key": "UI_SUBTITLE_BACK",
+    "text": "Atrás",
+    "flag": "0.87"
+   },
+   {
+    "key": "UI_SUBTITLE_SPEEDUP",
+    "text": "Acelerar",
+    "flag": "0.87"
+   },
+   {
+    "key": "UI_SUBTITLE_PLAY",
+    "text": "Reproducir",
+    "flag": "0.87"
+   },
+   {
+    "key": "UI_SUBTITLE_STOP",
+    "text": "Detener",
+    "flag": "0.87"
+   },
+   {
+    "key": "UI_SUBTITLE_FULLCREEN",
+    "text": "Pantalla completa",
+    "flag": "1"
+   },
+   {
+    "key": "UI_EXTRAS_TITLE",
+    "text": "EXTRAS",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_TITLE",
+    "text": "AJUSTES",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_FILTER",
+    "text": "Filtrar",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_SCREENMODE",
+    "text": "Modo de pantalla",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_BG",
+    "text": "Fondo",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_LANGUAGE",
+    "text": "Idioma",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_UI_VOLUME",
+    "text": "Volumen de la UI",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_CURSOR_SENS",
+    "text": "Sensibilidad",
+    "flag": "0.95"
+   },
+   {
+    "key": "UI_OPTIONS_PRECISION_CURSOR_SENS",
+    "text": "Sensibilidad",
+    "flag": "0.95"
+   },
+   {
+    "key": "UI_OPTIONS_SELECTED_LANGUAGE",
+    "text": "Español (ES)",
+    "flag": "1"
+   },
+   {
+    "key": "UI_LANGUAGE_WARNING",
+    "text": "<u><b>Advertencia</b></u>: cambiar el idioma cambiará a un archivo guardado del juego diferente",
+    "flag": "1"
+   },
+   {
+    "key": "UI_FILTER_ORIGINAL",
+    "text": "Píxel perfecto",
+    "flag": "1"
+   },
+   {
+    "key": "UI_FILTER_SMOOTH",
+    "text": "Liso",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SCREENMODE_NORMAL",
+    "text": "Normal",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SCREENMODE_FIT",
+    "text": "Adaptar",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SCREENMODE_FULSCREEN",
+    "text": "Pantalla completa",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_00",
+    "text": "Ninguno",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_01",
+    "text": "BG 01",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_02",
+    "text": "BG 02",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_03",
+    "text": "BG 03",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_04",
+    "text": "BG 04",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_05",
+    "text": "BG 05",
+    "flag": "1"
+   },
+   {
+    "key": "UI_LOADING",
+    "text": "Cargando...",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER_TITLE",
+    "text": "MANDO DE JUGADOR",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER",
+    "text": "Vuelve a conectar el mando del jugador o pulsa cualquier botón de un nuevo mando para asignarlo al jugador",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER_PC",
+    "text": "Vuelve a conectar el mando del jugador o pulsa cualquier botón de un nuevo mando o teclado para asignarlo al jugador",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER_PS4",
+    "text": "Vuelve a conectar el mando inalámbrico DUALSHOCK*4 o pulsa cualquier botón de un nuevo mando inalámbrico DUALSHOCK*4 para asignarlo al jugador",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER_PS5",
+    "text": "Vuelve a conectar el mando inalámbrico DualSense* o pulsa cualquier botón de un nuevo mando inalámbrico DualSense* para asignarlo al jugador",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_CHIEF_EXECUTIVE_OFFICER",
+    "text": "Director General",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_CHIEF_OPERATING_OFFICER",
+    "text": "Director de Operaciones",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_DIRECTOR_BUSINESS",
+    "text": "Director de Desarrollo de Negocio",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_PROJECT_MANAGER",
+    "text": "Director de proyectos",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_PROJECT_COORDINATOR",
+    "text": "Coordinador de proyectos",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_COMMUNITY_MANAGER",
+    "text": "Gestor de la comunidad",
+    "flag": "1"
+   },
+   {
+    "key": "UI_PAUSE_RESUME",
+    "text": "Resumir",
+    "flag": "1"
+   },
+   {
+    "key": "UI_PAUSE_MANUAL",
+    "text": "Manual",
+    "flag": "1"
+   },
+   {
+    "key": "UI_PAUSE_BACK_MENU",
+    "text": "Volver al menú principal",
+    "flag": "1"
+   },
+   {
+    "key": "UI_POPUP_WARNING_SAVE",
+    "text": "El juego no se guarda automáticamente ¿Estás seguro de que quieres ir al menú principal?",
+    "flag": "1"
+   },
+   {
+    "key": "UI_EXTRAS_ORIGINAL_SOUNDTRACKS",
+    "text": "Banda sonora",
+    "flag": "1"
+   },
+   {
+    "key": "UI_WELCOME_GAMERTAG",
+    "text": "Bienvenido, ",
+    "flag": "1"
+   }
+  ]
+ },
+ {
+  "language_block": "ITALIAN",
+  "offset": 16911856,
+  "byte_length": 2809,
+  "entries": [
+   {
+    "key": "UI_MAINMENU_CONTINUEGAME",
+    "text": "Continuare",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_STARTGAME",
+    "text": "Nuovo gioco",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_OPTIONS",
+    "text": "Impostazioni",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_EXTRAS",
+    "text": "Extra",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_CREDITS",
+    "text": "Crediti",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_EXIT",
+    "text": "Uscita",
+    "flag": "1"
+   },
+   {
+    "key": "UI_POPUP_EXIT_GAME",
+    "text": "Sei sicuro di voler lasciare il gioco?",
+    "flag": "1"
+   },
+   {
+    "key": "UI_MAINMENU_PRESS_ANY",
+    "text": "Premere un pulsante qualsiasi",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SUBTITLE_NAVIGATE",
+    "text": "Navigare",
+    "flag": "0.81"
+   },
+   {
+    "key": "UI_SUBTITLE_CONFIRM",
+    "text": "Confermare",
+    "flag": "0.81"
+   },
+   {
+    "key": "UI_SUBTITLE_CANCEL",
+    "text": "Cancellare",
+    "flag": "0.81"
+   },
+   {
+    "key": "UI_SUBTITLE_BACK",
+    "text": "Indietro",
+    "flag": "0.81"
+   },
+   {
+    "key": "UI_SUBTITLE_SPEEDUP",
+    "text": "Accelerare",
+    "flag": "0.81"
+   },
+   {
+    "key": "UI_SUBTITLE_PLAY",
+    "text": "Giocare",
+    "flag": "0.81"
+   },
+   {
+    "key": "UI_SUBTITLE_STOP",
+    "text": "Fermare",
+    "flag": "0.81"
+   },
+   {
+    "key": "UI_SUBTITLE_FULLCREEN",
+    "text": "A schermo intero",
+    "flag": "1"
+   },
+   {
+    "key": "UI_EXTRAS_TITLE",
+    "text": "EXTRA",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_TITLE",
+    "text": "IMPOSTAZIONI",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_FILTER",
+    "text": "Filtro",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_SCREENMODE",
+    "text": "Modalità schermo",
+    "flag": "0.95"
+   },
+   {
+    "key": "UI_OPTIONS_BG",
+    "text": "Sfondo",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_LANGUAGE",
+    "text": "Lingua",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_UI_VOLUME",
+    "text": "Volume della UI",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_CURSOR_SENS",
+    "text": "Sensibilità",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_PRECISION_CURSOR_SENS",
+    "text": "Sensibilità",
+    "flag": "1"
+   },
+   {
+    "key": "UI_OPTIONS_SELECTED_LANGUAGE",
+    "text": "Italiano",
+    "flag": "1"
+   },
+   {
+    "key": "UI_LANGUAGE_WARNING",
+    "text": "<u><b>Attenzione</b></u>: cambiando la lingua si passerà a un file di salvataggio del gioco diverso",
+    "flag": "1"
+   },
+   {
+    "key": "UI_FILTER_ORIGINAL",
+    "text": "Pixel perfetto",
+    "flag": "1"
+   },
+   {
+    "key": "UI_FILTER_SMOOTH",
+    "text": "Liscio",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SCREENMODE_NORMAL",
+    "text": "Normale",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SCREENMODE_FIT",
+    "text": "Adatto",
+    "flag": "1"
+   },
+   {
+    "key": "UI_SCREENMODE_FULSCREEN",
+    "text": "A schermo intero",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_00",
+    "text": "Nessuno",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_01",
+    "text": "BG 01",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_02",
+    "text": "BG 02",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_03",
+    "text": "BG 03",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_04",
+    "text": "BG 04",
+    "flag": "1"
+   },
+   {
+    "key": "UI_BG_05",
+    "text": "BG 05",
+    "flag": "1"
+   },
+   {
+    "key": "UI_LOADING",
+    "text": "Caricamento...",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER_TITLE",
+    "text": "CONTROLLER DEL GIOCATORE",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER",
+    "text": "Ricollegare il controller del giocatore o premere un pulsante qualsiasi di un nuovo controller per assegnarlo al giocatore.",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER_PC",
+    "text": "Ricollegare il controller del giocatore o premere un pulsante qualsiasi di un nuovo controller o tastiera per assegnarlo al giocatore.",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER_PS4",
+    "text": "Ricollegare il controller wireless DUALSHOCK*4 o premere un pulsante qualsiasi di un nuovo controller wireless DUALSHOCK*4 per assegnarlo al giocatore.",
+    "flag": "1"
+   },
+   {
+    "key": "UI_DISCONNECTED_CONTROLLER_PS5",
+    "text": "Ricollegare il controller wireless DualSense* o premere un pulsante qualsiasi di un nuovo controller wireless DualSense* per assegnarlo al giocatore.",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_CHIEF_EXECUTIVE_OFFICER",
+    "text": "Direttore esecutivo",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_CHIEF_OPERATING_OFFICER",
+    "text": "Direttore operativo",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_DIRECTOR_BUSINESS",
+    "text": "Direttore dello sviluppo commerciale",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_PROJECT_MANAGER",
+    "text": "Responsabile di progetto",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_PROJECT_COORDINATOR",
+    "text": "Coordinatore del progetto",
+    "flag": "1"
+   },
+   {
+    "key": "UI_CREDITS_COMMUNITY_MANAGER",
+    "text": "Responsabile della comunità",
+    "flag": "1"
+   },
+   {
+    "key": "UI_PAUSE_RESUME",
+    "text": "Riassumere",
+    "flag": "1"
+   },
+   {
+    "key": "UI_PAUSE_MANUAL",
+    "text": "Manuale",
+    "flag": "1"
+   },
+   {
+    "key": "UI_PAUSE_BACK_MENU",
+    "text": "Torna al menu principale",
+    "flag": "1"
+   },
+   {
+    "key": "UI_POPUP_WARNING_SAVE",
+    "text": "Il gioco non salva automaticamente, sei sicuro di voler tornare al menu principale?",
+    "flag": "1"
+   },
+   {
+    "key": "UI_EXTRAS_ORIGINAL_SOUNDTRACKS",
+    "text": "Colonna sonora",
+    "flag": "1"
+   },
+   {
+    "key": "UI_WELCOME_GAMERTAG",
+    "text": "Benvenuto, ",
+    "flag": "1"
+   }
+  ]
+ }
+]

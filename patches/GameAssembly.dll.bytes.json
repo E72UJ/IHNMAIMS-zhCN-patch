@@ -1,0 +1,50 @@
+[
+ {
+  "offset": 3264889,
+  "length": 3,
+  "old_hex": "490c0f",
+  "new_hex": "529e11"
+ },
+ {
+  "offset": 3265012,
+  "length": 3,
+  "old_hex": "7a1757",
+  "new_hex": "eed8dd"
+ },
+ {
+  "offset": 3265308,
+  "length": 3,
+  "old_hex": "252568",
+  "new_hex": "67153f"
+ },
+ {
+  "offset": 3265421,
+  "length": 3,
+  "old_hex": "2e7830",
+  "new_hex": "1a8af2"
+ },
+ {
+  "offset": 3265578,
+  "length": 3,
+  "old_hex": "504559",
+  "new_hex": "d69c86"
+ },
+ {
+  "offset": 3265678,
+  "length": 3,
+  "old_hex": "694949",
+  "new_hex": "353535"
+ },
+ {
+  "offset": 3265835,
+  "length": 2,
+  "old_hex": "712d",
+  "new_hex": "112c"
+ },
+ {
+  "offset": 3265948,
+  "length": 3,
+  "old_hex": "160408",
+  "new_hex": "bcb141"
+ }
+]
