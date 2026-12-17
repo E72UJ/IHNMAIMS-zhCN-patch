@@ -9,11 +9,7 @@
 
 ## 原理解析
 
-覆盖游戏内 12 个文件：
-
-- 经典游戏内容（`S.prg`、`SCREAM.RES`、`SCRIPTS.RES`）：中文版 DOS 程序 + 简体中文化后的文本与 16×15 点阵字库；
-- 兼容适配（`DosEmu.dll`、`GameAssembly.dll`）：适配中文版游戏的内存布局与事件识别，保证剧情检测与 Steam 成就正常触发；
-- Unity 资源（`resources.assets`、`sharedassets*.assets`、`level*`）：汉化新版菜单/手册文本，并内置霞鹜文楷中文字体。
+替换游戏内 12 个文件：中文版 DOS 游戏内核与简体文本/字库；适配中文版内存与事件检测以保留剧情和 Steam 成就；汉化 Unity 菜单/手册并内置霞鹜文楷字体。
 
 ## 作者
 
